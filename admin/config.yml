@@ -1,0 +1,60 @@
+
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "assets"
+public_folder: "/assets"
+
+collections:
+  - name: "config"
+    label: "Configuración del sitio"
+    files:
+      - file: "content/site.json"
+        label: "Datos del sitio"
+        name: "site"
+        fields:
+          - {label: "Título del sitio", name: "site_title", widget: "string"}
+          - {label: "Descripción", name: "site_description", widget: "text"}
+          - {label: "URL del sitio", name: "site_url", widget: "string"}
+          - {label: "Título del héroe", name: "hero_title", widget: "string"}
+          - {label: "Subtítulo del héroe", name: "hero_sub", widget: "text"}
+          - {label: "KPI empresas", name: "kpi_empresas", widget: "string"}
+          - {label: "KPI satisfacción", name: "kpi_satisfaccion", widget: "string"}
+          - {label: "KPI respuesta", name: "kpi_respuesta", widget: "string"}
+          - {label: "Email", name: "email", widget: "string"}
+          - {label: "Teléfono (tel:)", name: "phone", widget: "string"}
+          - {label: "Teléfono visible", name: "phone_pretty", widget: "string"}
+          - {label: "WhatsApp (593...)", name: "whatsapp", widget: "string"}
+          - {label: "Texto pie de página", name: "site_footer", widget: "text"}
+          - {label: "Necesidades (lista)", name: "needs", widget: "list", field: {label:"Item", name:"item", widget:"string"}}
+          - label: "Servicios"
+            name: "services"
+            widget: "list"
+            fields:
+              - {label:"Badge", name:"badge", widget:"string"}
+              - {label:"Título", name:"title", widget:"string"}
+              - {label:"Descripción", name:"body", widget:"text"}
+  - name: "casos"
+    label: "Casos de éxito"
+    label_singular: "Caso"
+    folder: "content/casos"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label:"Título", name:"title", widget:"string"}
+      - {label:"Resumen", name:"summary", widget:"text"}
+      - {label:"Contenido", name:"body", widget:"markdown"}
+
+  - name: "blog"
+    label: "Blog"
+    folder: "content/blog"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label:"Título", name:"title", widget:"string"}
+      - {label:"Fecha", name:"date", widget:"datetime"}
+      - {label:"Descripción", name:"description", widget:"text"}
+      - {label:"Contenido", name:"body", widget:"markdown"}

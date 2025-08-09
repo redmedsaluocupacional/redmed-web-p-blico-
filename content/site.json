@@ -1,0 +1,56 @@
+{
+  "site_title": "REDMED",
+  "site_description": "REDMED — Salud y Seguridad Ocupacional. IPER, SART, auditorías, exámenes ocupacionales y capacitaciones en Ecuador.",
+  "site_url": "#",
+  "hero_title": "Salud y Seguridad Ocupacional para PYMES, medianas y grandes",
+  "hero_sub": "Cumple normativa, protege a tu gente y optimiza la productividad con el equipo REDMED.",
+  "kpi_empresas": "250+",
+  "kpi_satisfaccion": "98%",
+  "kpi_respuesta": "24h",
+  "email": "redmedsaludocupacional@gmail.com",
+  "phone": "+593982101613",
+  "phone_pretty": "098 210 1613",
+  "whatsapp": "593982101613",
+  "site_footer": "Salud y Seguridad Ocupacional — Atención a nivel nacional.",
+  "needs": [
+    "Implementar o actualizar el SGSST",
+    "Preparar auditorías y evidencias (SART, clientes, ISO 45001)",
+    "Realizar IPER, AST y permisos de trabajo",
+    "Capacitar a personal y comités",
+    "Vigilancia de la salud y mediciones ambientales"
+  ],
+  "services": [
+    {
+      "badge": "Gestión",
+      "title": "Implementación y mejora del SGSST",
+      "body": "Diagnóstico inicial, plan anual, políticas, procedimientos e indicadores."
+    },
+    {
+      "badge": "Riesgos",
+      "title": "IPER y evaluaciones",
+      "body": "Identificación de peligros, evaluación y control de riesgos, AST e investigación de incidentes."
+    },
+    {
+      "badge": "Auditoría",
+      "title": "Auditorías internas y pre‑SART",
+      "body": "Revisión documental y en campo, hallazgos y planes de acción."
+    },
+    {
+      "badge": "Mediciones",
+      "title": "Higiene industrial",
+      "body": "Ruido, iluminación, estrés térmico, vibración y ergonomía."
+    },
+    {
+      "badge": "Formación",
+      "title": "Capacitaciones y simulacros",
+      "body": "Programas para operativos y mandos medios, emergencias y primeros auxilios."
+    },
+    {
+      "badge": "Salud",
+      "title": "Vigilancia de la salud",
+      "body": "Protocolos por exposición y evaluaciones ocupacionales."
+    }
+  ],
+  "facebook": "https://www.facebook.com/Redmed%20Salud%20Ocupacional",
+  "logo_path": "./assets/logo.png"
+}
